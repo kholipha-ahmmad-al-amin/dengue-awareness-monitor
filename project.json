@@ -1,0 +1,17 @@
+{
+  "number": 321,
+  "name": "dengue-awareness-monitor",
+  "title": "Dengue Awareness Monitor",
+  "niche": "educational seasonal awareness checklist",
+  "target_user": "community educators",
+  "primary_skill": "responsive web design",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "monitor a stream of records and surface threshold changes for educational seasonal awareness checklist.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain dengue-awareness addresses educational seasonal awareness checklist; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 33,
+  "workflow_index": 1
+}
